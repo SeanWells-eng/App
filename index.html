@@ -20,6 +20,10 @@
   .tbtn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer;color:var(--ink)}
   .tbtn.on{background:var(--green);border-color:var(--green);color:#fff}
   .modes{display:flex;gap:6px}
+
+  .sim-disclaimer{max-width:980px;margin:14px auto 0;padding:10px 16px;background:#fff8e8;border:1px solid #ead9ad;border-radius:12px;color:#5b5139;font-size:12.5px;line-height:1.45;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+  .sim-disclaimer strong{font-weight:800;color:#423b2b}
+  @media(max-width:980px){.sim-disclaimer{margin:10px 12px 0}}
   .layout{display:flex;gap:22px;align-items:flex-start;justify-content:center;padding:22px;min-height:calc(100% - 53px)}
   main{flex:1;display:flex;justify-content:center;min-width:0}
   body:not(.panel-open) aside{display:none}
@@ -125,6 +129,24 @@
     .home-promo{font-size:16px}
     .home-section-title{font-size:23px}
   }
+
+  /* Prepay Plan mode */
+  .prepay-usage-carousel{display:flex;overflow-x:auto;gap:10px;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;padding:2px 1px 8px;overscroll-behavior-x:contain}.prepay-usage-carousel::-webkit-scrollbar{display:none}
+  .prepay-usage-card{flex:0 0 100%;min-width:100%;background:#fff;border-radius:8px;box-shadow:0 5px 15px rgba(20,24,30,.14);padding:14px 14px 13px;cursor:pointer;margin-bottom:0;scroll-snap-align:start;scroll-snap-stop:always}
+  .prepay-usage-head{display:flex;align-items:center;justify-content:space-between}.prepay-usage-title{display:flex;align-items:center;gap:9px;font-size:17px}.prepay-usage-title svg{width:25px;height:25px}
+  .usage-dots{display:flex;gap:6px}.usage-dots i{width:7px;height:7px;border-radius:50%;background:#c7c9cc}.usage-dots i.on{background:#191b1d}
+  .prepay-usage-value{font-size:20px;margin:18px 0 12px;letter-spacing:-.5px}.usage-big{font-size:37px;line-height:.9;color:#0aaf6c;font-weight:400;letter-spacing:-2px}.usage-unit{font-size:25px;color:#0aaf6c}
+  .usage-greenbar{height:6px;border-radius:6px;background:#0aaf6c}.usage-renewbar{height:6px;border-radius:6px;background:#e7e9ed;margin-top:9px;position:relative;overflow:visible}.usage-renewbar i{position:absolute;left:0;top:0;bottom:0;width:90%;background:#17191b;border-radius:6px}.usage-renewbar b{position:absolute;left:90%;top:50%;width:8px;height:8px;border-radius:50%;background:#17191b;transform:translate(-50%,-50%)}
+  .usage-renew{font-size:15px;margin-top:10px}.usage-renew strong{font-weight:800}
+  .prepay-overview-title{font-size:24px;margin-top:16px}.prepay-plan-card{background:#fff;border-radius:17px;overflow:hidden;box-shadow:0 1px 5px rgba(0,0,0,.12)}
+  .prepay-plan-head{padding:20px;background:linear-gradient(180deg,#e2fbfd 0%,#edfff4 55%,#d4ffec 100%);position:relative}.prepay-plan-head h2{font-size:25px;margin:0 0 14px;color:#3f4856}.prepay-plan-price{font-size:17px;margin-bottom:20px}.prepay-dots{position:absolute;right:17px;top:15px;cursor:pointer}.prepay-auto{font-size:20px}.prepay-auto span{color:#d62f42}.prepay-auto a{float:right;color:#06734f;text-decoration:underline;cursor:pointer}
+  .prepay-plan-body{padding:22px 18px 18px}.prepay-plan-body section{margin-bottom:38px}.pp-label{font-size:18px;color:#444b57;margin-bottom:16px}.pp-big{font-size:25px;font-weight:500}.pp-renewline{height:7px;background:#e4e5e8;border-radius:8px;margin:15px 0 10px;position:relative}.pp-renewline i{position:absolute;left:0;top:0;bottom:0;width:88%;background:#17191b;border-radius:8px}.pp-renewline b{position:absolute;right:0;top:50%;width:9px;height:9px;border-radius:50%;background:#17191b;transform:translateY(-50%)}.pp-note{font-size:17px;color:#454b56}
+  .pp-split{display:flex;justify-content:space-between;align-items:end;font-size:18px}.pp-split b{font-size:26px;font-weight:600}.pp-green{height:7px;background:#08ad6a;border-radius:8px;margin:15px 0 10px}.pp-rightnote{text-align:right;font-size:16px;color:#454b56}.pp-info{display:inline-grid;place-items:center;width:18px;height:18px;border:2px solid #0b6d57;border-radius:50%;font-size:12px;color:#0b6d57;font-weight:800}.prepay-manage{margin-top:4px;font-size:18px}
+  .prepay-addon-head{justify-content:space-between;padding:0 20px;margin-top:28px}.prepay-addon-head .sec{font-size:24px}.prepay-addon-head .addlink{font-size:18px}.prepay-empty{border:2px solid #d7d9dc;background:#f7f8f9;padding:38px 20px}
+  @media(max-width:430px){.prepay-usage-value{font-size:18px}.usage-big{font-size:34px}.usage-unit{font-size:22px}.prepay-plan-head h2{font-size:23px}.prepay-auto{font-size:18px}}
+
+  /* Auto Renew */
+  .ar-head{display:flex;align-items:center;padding:10px 14px 12px;border-bottom:1px solid #bfc3c8;background:#f6f7f8;position:sticky;top:0;z-index:6}.ar-head .ar-back{width:34px;display:grid;place-items:center;cursor:pointer}.ar-head .ar-center{flex:1;text-align:center}.ar-title{font-size:27px;font-weight:600;line-height:1.05}.ar-sub{font-size:16px;margin-top:5px}.ar-menu{width:34px;text-align:right;font-size:28px;letter-spacing:2px}.ar-wrap{padding:20px 16px 28px}.ar-section-title{font-size:26px;font-weight:600;margin:0 0 18px}.ar-card{background:#fff;border-radius:0 0 18px 18px;box-shadow:0 2px 6px rgba(0,0,0,.12);overflow:hidden;margin-bottom:32px}.ar-plan-head{background:linear-gradient(180deg,#e5fbfc 0%,#e9fff4 100%);padding:20px;position:relative}.ar-plan-head h2{font-size:27px;margin:0 0 16px;color:#3e4654}.ar-plan-head .ar-price{font-size:18px}.ar-dots{position:absolute;right:18px;top:14px;font-size:24px}.ar-renew{padding:25px 20px 28px}.ar-renew .label{font-size:18px;color:#444b57;margin-bottom:16px}.ar-renew .days{font-size:27px;font-weight:600}.ar-renewline{height:7px;background:#d9dadd;border-radius:8px;margin:16px 0 12px;position:relative}.ar-renewline i{position:absolute;left:0;top:0;bottom:0;width:88%;background:#17191b;border-radius:8px}.ar-renewline b{position:absolute;right:0;top:50%;width:9px;height:9px;border-radius:50%;background:#17191b;transform:translateY(-50%)}.ar-date{font-size:18px;color:#464c57}.ar-how{background:#fff;border-radius:18px;box-shadow:0 1px 5px rgba(0,0,0,.10);padding:24px 20px}.ar-how h2{font-size:26px;margin:0 0 18px}.ar-how p{font-size:18px;line-height:1.48;color:#4c5260;margin:0 0 24px}.ar-how .learn{color:#2e333a;text-decoration:underline}.ar-setup{font-size:18px;padding:16px}.ar-simple .ar-card{border-radius:0 0 18px 18px}.ar-simple .ar-plan-head{height:16px;padding:0}.ar-simple .ar-renew{padding-top:28px}
 
   .ring{width:34px;height:34px;border-radius:50%;background:conic-gradient(from 120deg,#27c79a,#137a4a,#27c79a);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px));mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px))}
   .bell{color:#3a3f45}
@@ -438,7 +460,6 @@
   .daily-balance strong{color:#07834a;font-size:15px}
   .daily-balance .btn{width:auto;padding:10px 20px;background:#fff;color:#30343a;border:1px solid #737b87}
   .deal-board{margin:0 14px;background:linear-gradient(145deg,#087041,#003d27 70%);color:#fff;border-radius:6px;padding:18px 14px 16px;box-shadow:inset 0 0 28px rgba(0,0,0,.13);position:relative;overflow:hidden}
-  .deal-board.clickable{cursor:pointer}
   .deal-board-title{text-align:center;font-size:13px;margin-bottom:12px}
   .deal-reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;align-items:stretch}
   .deal-reel{height:174px;background:linear-gradient(90deg,#d5d5d5 0,#fff 20%,#fff 80%,#d5d5d5 100%);border:3px solid #dde1e2;border-radius:3px;color:#17191c;box-shadow:0 0 0 2px #24352d,0 4px 8px rgba(0,0,0,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px 4px;position:relative;overflow:hidden}
@@ -448,9 +469,14 @@
   .deal-reel .deal-amount{font-size:18px;font-weight:800;line-height:1.05}
   .deal-reel .deal-unit,.deal-reel .deal-period{font-size:11px;line-height:1.25}
   .deal-reel .deal-price{font-size:16px;font-weight:800;color:#087b48;margin-top:2px}
+  .deal-reel.revealed{cursor:pointer;transition:transform .12s ease,box-shadow .12s ease}.deal-reel.revealed:active{transform:scale(.985)}
   .deal-reel .deal-link{font-size:10px;color:#087b48;margin-top:auto;padding-top:8px;font-weight:700;cursor:pointer}
   .deal-board-message{text-align:center;font-size:13px;line-height:1.45;margin-top:14px}
-  .deal-spin-hint{text-align:center;font-size:12px;line-height:1.4;margin-top:14px;opacity:.9}
+  .deal-spin-wrap{display:flex;justify-content:center;margin-top:24px}
+  .deal-spin-btn{min-width:170px;border:2px solid rgba(255,255,255,.95);background:transparent;color:#fff;border-radius:999px;padding:12px 30px;font-size:17px;font-weight:600;cursor:pointer}
+  .deal-spin-btn:active{transform:scale(.98)}
+  .deal-spin-btn[disabled]{opacity:.75;cursor:default}
+  .deal-spin-hint{text-align:center;font-size:12px;line-height:1.4;margin-top:10px;opacity:.9}
   .daily-copy{background:#fff;margin:16px 14px;padding:18px 14px;color:#646b78;font-size:13px;line-height:1.55}
   .daily-copy h3{color:#22262b;font-size:16px;line-height:1.35;margin:0 0 10px}
   .daily-copy p{margin:0 0 12px}
@@ -519,6 +545,52 @@
   }
   @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
+
+  /* Saved cards screen */
+  .view.bgsaved{background:#f7f7f8;background-image:radial-gradient(90% 42% at 18% 4%,rgba(255,255,255,.96),rgba(255,255,255,.35) 58%,transparent 72%),radial-gradient(120% 38% at 66% 96%,rgba(255,255,255,.92),transparent 70%)}
+  .savedcards-page{padding:18px 16px 34px}
+  .savedcards-empty{background:#fff;border-radius:15px;box-shadow:0 4px 14px rgba(16,24,40,.16);padding:34px 16px 20px;min-height:310px}
+  .savedcards-illus{width:92px;height:70px;margin:0 auto 32px;position:relative;border-radius:7px;background:linear-gradient(#eeeeef 0 15%,#db261e 15% 31%,#efefef 31% 100%);box-shadow:inset 0 0 0 1px #e4e4e6}
+  .savedcards-illus::before{content:"";position:absolute;left:10px;right:10px;top:36px;height:12px;border-radius:3px;background:#e2e2e4;box-shadow:0 17px 0 -3px #dedee0}
+  .savedcards-illus::after{content:"";position:absolute;right:8px;bottom:8px;width:18px;height:3px;border-radius:2px;background:#222}
+  .savedcards-copy{font-size:17px;line-height:1.48;margin:0 0 28px;color:#17191b}
+  .savedcards-add{font-size:18px;font-weight:500;padding:13px 16px;background:#4da96a;color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+  .savedcards-add:active{transform:translateY(1px)}
+  .savedcards-list .savedcard{background:#fff;box-shadow:var(--shadow)}
+
+  /* Add card / Worldline training flow */
+  .savedcards-intro{font-size:14px;line-height:1.45;color:#4f5662;margin:2px 4px 20px}
+  .savedcards-title{font-size:22px;font-weight:500;margin:0 4px 14px}
+  .savedcards-list-card{background:#fff;border-radius:7px;box-shadow:0 3px 12px rgba(0,0,0,.12);padding:20px 16px;margin-bottom:18px}
+  .savedcards-brandrow{display:flex;align-items:center;gap:10px;font-size:22px}
+  .savedcards-visa{display:grid;place-items:center;width:44px;height:28px;border-radius:4px;background:#e9e9e9;color:#13539a;font-size:13px;font-weight:900;font-style:italic}
+  .savedcards-number,.savedcards-exp{font-size:20px;margin-top:18px}
+  .cardentry-page{background:#f7f7f8;min-height:100%;padding-bottom:32px}
+  .merchant-name{background:#fff;border-bottom:1px solid #ddd;padding:38px 0 32px;text-align:center;font-size:28px;font-weight:300;color:#514c4c;white-space:nowrap;overflow:hidden}
+  .worldline-form{padding:170px 54px 18px}
+  .pay-steps{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:end;text-align:center;color:#514c4c;font-size:14px;margin-bottom:28px}
+  .pay-step-line{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;margin:-3px 36px 0}
+  .pay-step-line span{height:3px;background:#dedede;position:relative}
+  .pay-step-line span:first-child{background:#514c4c}
+  .pay-step-line span:first-child:before{content:'✓';position:absolute;left:-1px;top:-13px;width:19px;height:19px;border-radius:50%;color:#0aa64f;background:#fff;font-weight:900;font-size:20px}
+  .pay-step-line span:first-child:after{content:'';position:absolute;right:-5px;top:-4px;width:10px;height:10px;border-radius:50%;background:#5a5353}
+  .pay-step-line span:last-child:after{content:'';position:absolute;right:-2px;top:-4px;width:10px;height:10px;border-radius:50%;background:#ddd}
+  .wl-label{display:block;font-size:18px;color:#514c4c;margin:20px 0 8px}
+  .wl-input,.wl-select{width:100%;height:62px;border:1px solid #989393;border-radius:5px;background:#fff;font-size:20px;padding:0 18px;outline:none}
+  .wl-input:focus,.wl-select:focus{border-color:#0f7a4a;box-shadow:0 0 0 2px rgba(15,122,74,.15)}
+  .wl-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .wl-cvv{display:flex;align-items:center;gap:18px}.wl-cvv .wl-input{max-width:138px}
+  .wl-help{font-size:18px;font-weight:700;border:2px solid #111;border-radius:50%;width:20px;height:20px;display:grid;place-items:center}
+  .wl-total{display:flex;justify-content:space-between;background:#fff;margin:42px -28px 22px;padding:20px 28px;font-size:20px}.wl-total b{font-weight:800}
+  .wl-pay{background:#087b36;color:#fff;border-radius:4px;font-size:23px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:10px}
+  .wl-cancel{display:block;text-align:center;margin:128px 0 66px;text-decoration:underline;font-size:18px;font-weight:700;cursor:pointer}
+  .worldline-footer{text-align:center;color:#666;font-size:14px}.worldline-word{font-size:34px;font-weight:900;color:#119a9a;letter-spacing:-2px;margin:12px 0 20px}.worldline-links{text-decoration:underline;font-size:16px}
+  .security-overlay{position:absolute;inset:0;z-index:120;background:rgba(0,0,0,.58);display:flex;align-items:flex-end}
+  .security-panel{width:100%;background:#292929;color:#fff;padding:38px 34px 48px;min-height:360px}
+  .security-panel p{font-size:23px;line-height:1.35;margin:0 0 30px}
+  .security-panel .btn{font-size:21px;font-weight:500;padding:15px}.security-confirm{background:#00b46b;color:#fff}.security-cancel{background:#6f7b96;color:#fff;margin-top:20px}
+  @media(max-width:520px){.worldline-form{padding:120px 28px 18px}.merchant-name{font-size:25px}.wl-label{font-size:16px}.wl-input,.wl-select{height:58px;font-size:18px}.wl-cancel{margin-top:95px}}
+
 </style>
 </head>
 <body>
@@ -528,11 +600,14 @@
       <div class="sub">Unofficial training sandbox · static HTML · unlimited concurrent agents · Keyboard: <span class="kbd">Esc</span> closes overlays</div>
     </div>
     <div class="modes">
-      <button class="tbtn on" id="modeExisting">Existing account</button>
+      <button class="tbtn" id="modeExisting">Pay’n’Go</button>
+      <button class="tbtn on" id="modePrepay">Prepay Plan</button>
       <button class="tbtn" id="modeNew">New account (first-run)</button>
       <button class="tbtn" id="panelToggle" aria-expanded="false">🛠 Support tools</button>
     </div>
   </div>
+
+  <div class="sim-disclaimer" role="note"><strong>Disclaimer:</strong> Customer details such as active plans, active Add-Ons and Daily Deals may differ due to personalised offers and individual account eligibility. This simulator is for training purposes only.</div>
   <div class="scrim mob" id="scrim"></div>
   <div id="live" class="sr-only" aria-live="polite"></div>
   <div class="layout">
@@ -767,13 +842,16 @@ const TIPS = {
 
 function defaultState(){
   return {
-    route:'home', view:'screen', hist:[],
-    customer:{name:'Pay & Go', msisdn:'021 027 63868', balance:3.50, expiry:'30 Apr 27',
-      plan:{type:'paygo', label:'Pay & Go', rates:{mb:'50c',min:'49c',txt:'20c'}}},
+    mode:'prepay', route:'home', view:'screen', hist:[],
+    customer:{name:'Starter Prepay', msisdn:'021 145 3657', balance:12.00, expiry:'7 Aug 27',
+      plan:{type:'prepay', label:'Starter Prepay', price:10, autoRenew:false, renewalDays:27, renewDate:'7 Sep 26', dataLeft:250, dataTotal:250, minsLeft:100, minsTotal:100, txts:'Unlimited'}},
+    homeUsageSlide:0,
     wallet:{tab:'earn', offer:0, slide:0, dollars:30, tradeIn:0, offerDetail:null},
     deals:{spun:false,revealed:0,spinning:false},
     addOns:[],
     savedCards:[{name:'Sean',brand:'VISA',last4:'0708'}],
+      savedCardsScreen:[],
+    cardEntry:{number:'',name:'',month:'09',year:'2026',cvv:'',security:false},
     topup:{method:'card',amount:23,more:false,custom:16,voucher:'',showCardList:false},
     pay:{anotherMethod:'card',anotherNum:'',step:22,acctMethod:'card',acctNum:'',acctAmt:''},
     usage:{tab:'daily'},
@@ -783,7 +861,7 @@ function defaultState(){
     addsvc:{number:'',code:'',sentCode:null,auth:false},
     newacct:{on:false,tab:'signin',email:'',pass:'',keep:false,fn:'',ln:'',dob:'',accept:false,registered:false,verified:false,signedIn:false,hasService:false,busy:false},
     flags:{networkError:false,paymentDeclined:false,topUpLimitReached:false,planBlocked:false,walletUnavailable:false,sessionExpired:false,walletOnboarding:false,fast:false},
-    expanded:{}, refreshed:'09:47'
+    expanded:{}, refreshed:'09:16'
   };
 }
 let S = defaultState();
@@ -796,16 +874,16 @@ const TITLES = {topup:'Top up',active:'Active Plans & Add-ons',changeplan:'Chang
   dailydeals:'Daily Deals',wallet:'One Wallet',login:'Sign in',payments:'Payments',autotopup:'Auto top up',
   topupanother:'Top up another number',payanother:'Pay another account',usage:'View detailed usage',
   profile:'My profile',appsettings:'App settings',notifications:'Notification',personalisation:'Personalisation',
-  appearance:'Appearance',sharenetwork:'Share network data',walletactivity:'Activity',walloffer:'Offer details',
-  addService:'Add a service',chooseService:'Choose your service',enterNumber:'Enter your number',enterCode:'Enter confirmation code',
-  _shop:'Online shop',_orders:'My orders',_cards:'Saved cards',_help:'Help topics',_roam:'Roaming overseas'};
+  appearance:'Appearance',sharenetwork:'Share network data',walletactivity:'Activity',walloffer:'Offer details',addcard:'Add a new card',
+  autoRenew:'Auto Renew', addService:'Add a service',chooseService:'Choose your service',enterNumber:'Enter your number',enterCode:'Enter confirmation code',
+  _shop:'Online shop',_orders:'My orders',_cards:'My Credit & Debit Cards',_help:'Help topics',_roam:'Roaming overseas'};
 const LOADS = ['topup','active','changeplan','addons','dailydeals','autotopup','topupanother','payanother','usage','profile','rewards'];
 
 function bgFor(route,view){
   if(view==='load') return route==='rewards'?'bgdark':'dotted';
   if(view==='error') return 'dotted';
   if(route==='home') return 'home-bg';
-   return ({wallet:'bgwhite',walletactivity:'bgdark',walloffer:'bggreen',rewards:'bgwhite',helpLanding:'bghelp',helpChat:'bgchat',smsView:'bgdark',welcome:'bgwelcome',auth:'bgauth',regEmailSent:'bgauth'}[route]||'dotted');
+   return ({wallet:'bgwhite',walletactivity:'bgdark',walloffer:'bggreen',rewards:'bgwhite',_cards:'bgsaved',helpLanding:'bghelp',helpChat:'bgchat',smsView:'bgdark',welcome:'bgwelcome',auth:'bgauth',regEmailSent:'bgauth'}[route]||'dotted');
 }
 function navigate(route){
   if(route==='back'){ back(); return; }
@@ -849,6 +927,7 @@ function render(){
     case 'walloffer': v.innerHTML = walOfferView(); break;
     case 'payments': v.innerHTML = subHead('Payments')+paymentsView(); break;
     case 'autotopup': v.innerHTML = subHead('Auto top up')+autoTopupView(); break;
+    case 'autoRenew': v.innerHTML = autoRenewView(); break;
     case 'topupanother': v.innerHTML = subHead('Top up another number')+topupAnotherView(); break;
     case 'payanother': v.innerHTML = subHead('Pay another account')+payAnotherView(); break;
     case 'usage': v.innerHTML = subHead('View detailed usage')+usageView(); break;
@@ -870,6 +949,8 @@ function render(){
     case 'auth': v.innerHTML = authView(); break;
     case 'regEmailSent': v.innerHTML = regEmailSentView(); break;
     case 'login': v.innerHTML = loginView(); break;
+    case '_cards': v.innerHTML = subHead('My Credit & Debit Cards',true)+savedCardsView(); break;
+    case 'addcard': v.innerHTML = subHead('Add a new card',true)+addCardView(); break;
     default: v.innerHTML = subHead(TITLES[S.route]||'Menu')+placeholderView();
   }
   afterRender();
@@ -888,6 +969,23 @@ function topline(){return `<div class="topline"><div class="row">${I.personS}<b>
 function payLogos(){return `<div class="paylogos"><span class="plogo amex">AMEX</span><span class="plogo mc"><i></i><i></i></span><span class="plogo visa">VISA</span><span class="plogo jcb">JCB</span></div><div class="worldline">WORLDLINE <svg width="16" height="12" viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12a10 10 0 0 1 14 0M5 9a6 6 0 0 1 8 0M8 6a2 2 0 0 1 2 0"/></svg></div>`;}
 function togRow(l,k,on){return `<div class="tog"><span>${l}</span><div class="sw ${on?'on':''}" data-set="${k}"></div></div>`;}
 
+function prepayUsageCard(){
+  const p=S.customer.plan;
+  const cards=[
+    {key:'Data',icon:I.chart,value:`<span class="usage-big">${p.dataLeft}</span><span class="usage-unit">MB</span> left of ${p.dataTotal}MB`},
+    {key:'Mins',icon:'<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6.6 2.8l3 4.7-2.1 2.1c1.4 3 3.8 5.4 6.8 6.8l2.1-2.1 4.7 3c.4.3.6.8.4 1.3-.7 1.8-2.4 3-4.4 3C9.2 21.6 2.4 14.8 2.4 6.9c0-2 1.2-3.7 3-4.4.5-.2 1 0 1.2.3z"/></svg>',value:`<span class="usage-big">${p.minsLeft}</span> left of ${p.minsTotal} mins`},
+    {key:'TXTs',icon:'<svg width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 5h12v8H8l-4 3v-3H3z"/><path d="M10 9h11v8h-3v3l-4-3h-4z"/></svg>',value:`<span class="usage-big">${p.txts}</span> <span class="usage-unit">TXTs</span>`}
+  ];
+  return `<div class="prepay-usage-carousel" id="prepayUsageCarousel" aria-label="Plan entitlements. Swipe horizontally for Data, Mins and TXTs">
+    ${cards.map((c,idx)=>`<div class="prepay-usage-card" data-nav="active" role="button" tabindex="0" aria-label="${c.key} plan usage. Tap to open Active Plans and Add-ons">
+      <div class="prepay-usage-head"><span class="prepay-usage-title">${c.icon}<b>${c.key}</b></span><span class="usage-dots">${[0,1,2].map(i=>`<i class="${i===idx?'on':''}"></i>`).join('')}</span></div>
+      <div class="prepay-usage-value">${c.value}</div>
+      <div class="usage-greenbar"></div><div class="usage-renewbar"><i></i><b></b></div>
+      <div class="usage-renew"><strong>${p.renewalDays} days</strong> until plan renews on ${p.renewDate}</div>
+    </div>`).join('')}
+  </div>`;
+}
+
 function homeView(){
   if(S.newacct.on && S.newacct.signedIn && !S.newacct.hasService) return newHomeEmpty();
   const p=S.customer.plan;
@@ -901,14 +999,14 @@ function homeView(){
          </div>
          <div class="home-plan-hint">Tap here to change your plan or buy an Add-On</div>
        </div>`
+    : p.type==='prepay' ? prepayUsageCard()
     : `<div class="home-plan" data-nav="active"><div class="home-plan-title">${p.label}</div><div class="price">${money(p.price)}<span> /month</span></div><div class="home-plan-hint" style="margin-top:12px">${p.summary||''}</div><div class="home-plan-hint" style="margin-top:12px">Tap here to change your plan or buy an Add-On</div></div>`;
   const menuRow=(ic,lbl,nav)=>`<div class="listrow" data-nav="${nav}">${ic}<span class="lbl">${lbl}</span>${I.chev}</div>`;
   const banner = S.flags.sessionExpired ? `<div class="sessbanner">Your session has expired. <span class="link" data-nav="login">Sign in</span></div>` : '';
-  const displayNumber=(S.newacct.on&&S.newacct.hasService)?S.customer.msisdn:S.customer.msisdn;
   return `<div class="home-shell">
     <div class="home-hero">
       <div class="home-apphead"><div class="ring"></div>${I.bell}</div>
-      <div class="home-number" data-act="openAcct">${displayNumber}</div>
+      <div class="home-number" data-act="openAcct">${S.customer.msisdn}</div>
       ${banner}${plan}
       <div class="home-grid">
         <div class="home-balance-card" data-nav="topup">
@@ -967,7 +1065,7 @@ function topupView(){
     const cardRow = t.showCardList
       ? `<div class="savedcard" data-toggle="cardlist"><span class="muted">Select payment method</span>${I.down}</div><div class="savedcard" style="margin-top:8px"><span class="muted">Use another credit/debit card</span><span style="margin-left:auto;font-size:20px">+</span></div>`
       : `<div class="savedcard" data-toggle="cardlist"><span style="font-weight:600">${S.savedCards[0].name}</span><span class="vbadge">${S.savedCards[0].brand}</span><span class="muted">•••• •••• •••• ${S.savedCards[0].last4}</span>${I.down}</div>`;
-    const moreBox = t.more ? `<input class="box" id="customAmt" type="number" min="1" value="${t.custom}" style="margin-top:12px"><div class="amtlist">${[5,10,15,16,20,25,26,27,28,30,40,50,75,100].map(v=>`<div class="${Number(t.custom)===v?'sel':''}" data-custom="${v}">$${v}</div>`).join('')}</div>` : '';
+    const moreBox = t.more ? `<input class="box" id="customAmt" type="number" min="1" value="${t.custom}" style="margin-top:12px"><div class="amtlist">${[16,18,20,21,22,24,...Array.from({length:76},(_,i)=>25+i)].map(v=>`<div class="${Number(t.custom)===v?'sel':''}" data-custom="${v}">$${v}</div>`).join('')}</div>` : '';
     body = `<div class="sec" style="margin:14px 0 0">Choose a top up method</div>${methodCard}
       <div class="sec">Top up amount</div>
       <div class="card"><div class="pills">${pill(10)}${pill(17)}${pill(23)}<button class="pill ${t.more?'sel':''}" data-amt="more">More</button></div>${moreBox}${cardRow}</div>
@@ -982,6 +1080,23 @@ function topupView(){
 
 function activeView(){
   const p=S.customer.plan;
+  if(p.type==='prepay'){
+    const addons = S.addOns.length
+      ? S.addOns.map(a=>`<div class="card"><div class="row" style="justify-content:space-between"><b>${a.t}</b>${I.dots}</div><div class="muted small" style="margin-top:4px">${a.d}</div></div>`).join('')
+      : `<div class="empty prepay-empty">${I.phoneMinus}<div style="font-weight:800;font-size:23px;margin-top:16px">No Active Add-On</div><div class="muted" style="margin:10px 0 20px">You can get Add-Ons for data, mins and TXTs.</div><button class="btn btn-green" style="max-width:220px;margin:0 auto" data-nav="addons">Explore Add-Ons</button></div>`;
+    return topline()+`<div class="sec prepay-overview-title">Plan Overview</div><div class="pad"><div class="prepay-plan-card">
+      <div class="prepay-plan-head"><span class="prepay-dots" data-act="quick">${I.dots}</span><h2>${p.label}</h2><div class="prepay-plan-price">$${p.price} a month</div><div class="prepay-auto">Auto renew: <span>Off</span><a data-act="setupAuto">Set up now</a></div></div>
+      <div class="prepay-plan-body">
+        <section><div class="pp-label">Renewal</div><div class="pp-big">${p.renewalDays} days left</div><div class="pp-renewline"><i></i><b></b></div><div class="pp-note">Plan renews on ${p.renewDate.replace('7 Sep 26','07 Sep 2026')}</div></section>
+        <section><div class="pp-label">Data</div><div class="pp-split"><span><b>${p.dataLeft} MB</b> left</span><span>${p.dataTotal} MB</span></div><div class="pp-green"></div><div class="pp-rightnote">${p.dataTotal}MB plan data</div></section>
+        <section><div class="pp-label">Mins</div><div class="pp-split"><span><b>${p.minsLeft} MINS</b> left</span><span>${p.minsTotal} MINS</span></div><div class="pp-green"></div><div class="pp-rightnote">plan mins</div></section>
+        <section><div class="pp-label">TXT &amp; MMS <span class="pp-info">i</span></div><div class="pp-big">Unlimited</div></section>
+        <button class="btn btn-green prepay-manage" data-nav="changeplan">Manage Plan</button>
+      </div>
+    </div></div>
+    <div class="row prepay-addon-head"><div class="sec" style="margin:0">Add-Ons</div><span class="addlink" data-nav="addons">${I.plus} <u>Buy Add-Ons</u></span></div>
+    <div class="pad" style="margin-top:12px">${addons}</div><div style="height:24px"></div>`;
+  }
   const planCard = p.type==='paygo'
     ? `<div class="planhead"><div class="row" style="justify-content:space-between"><b style="font-size:18px">Pay &amp; Go</b><span data-act="quick">${I.dots}</span></div><div class="muted small" style="margin-top:6px">50c per MB. 49c per Min. 20c per TXT</div></div><div style="padding:14px"><button class="btn btn-green" data-nav="changeplan">Manage Plan</button></div>`
     : `<div class="planhead"><div class="row" style="justify-content:space-between"><b style="font-size:18px">${p.label}</b><span data-act="quick">${I.dots}</span></div><div class="muted small" style="margin-top:6px">${money(p.price)}/month · ${p.summary||''}</div></div><div style="padding:14px"><button class="btn btn-green" data-nav="changeplan">Manage Plan</button></div>`;
@@ -1033,27 +1148,26 @@ function dailyView(){
     const revealed=d.spun || i<d.revealed;
     const spinning=d.spinning && i>=d.revealed;
     if(!revealed) return `<div class="deal-reel ${spinning?'spinning':''}"><span class="burst">${I.qstar}</span></div>`;
-    return `<div class="deal-reel">
+    return `<div class="deal-reel revealed" data-act="dealDetail" data-i="${i}" role="button" tabindex="0" aria-label="View and buy ${deal.amt} ${deal.unit} ${deal.per} for ${deal.price}">
       <div class="deal-amount">${deal.amt}</div>
       <div class="deal-unit">${deal.unit}</div>
       <div class="deal-period">${deal.per}</div>
       <div class="deal-price">${deal.price}</div>
-      <div class="deal-link" data-act="dealDetail" data-i="${i}">Details ›</div>
+      <div class="deal-link">Details ›</div>
     </div>`;
   };
-  const boardAction=!d.spun&&!d.spinning?' data-act="spin"':'';
   return `<div class="daily-profile">
       <div class="avatar">${I.person}</div>
       <div class="account-id">${rawPrepay()}</div>
       <div class="mobile">${S.customer.msisdn}</div>
     </div>
     <div class="daily-balance"><strong>Balance ${money(S.customer.balance)}</strong><button class="btn" data-nav="topup">Top up&nbsp; ›</button></div>
-    <div class="deal-board ${!d.spun&&!d.spinning?'clickable':''}"${boardAction}>
+    <div class="deal-board">
       <div class="deal-board-title">Daily deals for ${S.customer.msisdn}</div>
       <div class="deal-reels">${DEALS.map(reel).join('')}</div>
       ${d.spun
         ? `<div class="deal-board-message">Here's today's exclusive deals!<br>Click each for details and buy one<br>or all three.</div>`
-        : `<div class="deal-spin-hint">${d.spinning?'Revealing today\'s deals…':'Tap the reels to reveal today\'s deals'}</div>`}
+        : `<div class="deal-spin-wrap"><button class="deal-spin-btn" data-act="spin" ${d.spinning?'disabled':''}>${d.spinning?'Spinning…':'Spin'}</button></div>${d.spinning?'<div class="deal-spin-hint">Revealing today\'s deals…</div>':''}`}
     </div>
     <div class="daily-copy">
       <h3>How to get the most out of your number's daily deals</h3>
@@ -1132,12 +1246,20 @@ function paymentsView(){
   const c=(t,s,nav)=>`<div class="card barcard" data-nav="${nav}" style="cursor:pointer"><b>${t}</b><div class="muted small" style="margin-top:4px">${s}</div><span style="position:absolute;right:16px;top:50%;transform:translateY(-50%)">${I.chev}</span></div>`;
   return `<div class="pad" style="padding-top:8px">${c('Top up','Top up to keep using your service','topup')}${c('Auto top up','Make sure you never run out of credit','autotopup')}${c('Top up another number','You\'ll need to know the mobile number','topupanother')}${c('Pay another account','You\'ll need to know the account number','payanother')}</div><div style="height:18px"></div>`;
 }
+function autoRenewView(){
+  const p=S.customer.plan;
+  const simple = S.hist[S.hist.length-1]==='active';
+  const head=`<div class="ar-head"><div class="ar-back" data-nav="back">${I.back}</div><div class="ar-center"><div class="ar-title">Auto Renew</div><div class="ar-sub">64211453657 &nbsp;·&nbsp; Bal ${money(S.customer.balance).replace('.00','.0')}</div></div><div class="ar-menu">•••</div></div>`;
+  const details = simple ? `<div class="ar-card"><div class="ar-plan-head"><h2>${p.label}</h2><div class="ar-price">$${p.price} a month</div><span class="ar-dots">•••</span></div><div class="ar-renew"><div class="label">Renewal</div><div class="days">${p.renewalDays} days left</div><div class="ar-renewline"><i></i><b></b></div><div class="ar-date">Plan renews on ${p.renewDate.replace('7 Sep 26','07 Sep 2026')}</div></div></div>` : `<div class="ar-card"><div class="ar-plan-head" style="height:16px;padding:0"></div><div class="ar-renew"><div class="label">Renewal</div><div class="days">${p.renewalDays} days left</div><div class="ar-renewline"><i></i><b></b></div><div class="ar-date">Plan renews on ${p.renewDate.replace('7 Sep 26','07 Sep 2026')}</div></div></div>`;
+  return head+`<div class="ar-wrap">${simple?'<div class="ar-section-title">Auto Renew details</div>':''}${details}<div class="ar-how"><h2>How Auto Renew works</h2><p>Auto Renew automatically pays for your plan to renew each month. We’ll charge your chosen debit or credit card instead of your Prepay balance, so you don’t have to worry about your Prepay plan pausing.</p><p>You can change your plan, update your Auto Renew payment method, set up or cancel Auto Renew any time before 5pm the day before your plan renews.<span class="learn">Learn more.</span></p><button class="btn btn-green ar-setup" data-act="startAutoRenewSetup">Set up Auto Renew</button></div></div>`;
+}
+
 function autoTopupView(){
   return `<div class="pad" style="padding-top:8px">
     <div class="infobox">${I.info}<div>Auto Top Up is only triggered when the account balance is $5 or below. If it's higher than $5, the automatic top up won't happen, and the plan won't renew, which means any carryover entitlements will be lost.</div></div>
     <div class="sec" style="margin:14px 0 6px">Existing Auto Top Ups</div>
     <div class="muted" style="padding:6px 4px">You don't have any Auto Top Up set up. To start setting up one now, press the Set Up Auto Top Up button below</div>
-    <button class="btn btn-green" style="margin-top:12px" data-act="setupAuto">Set up Auto Top Up</button>
+    <button class="btn btn-green" style="margin-top:12px" data-act="setupAutoTopup">Set up Auto Top Up</button>
     ${payLogos()}<div style="height:18px"></div></div>`;
 }
 function topupAnotherView(){
@@ -1221,6 +1343,43 @@ function rewardsView(){
 function loginView(){
   return subHead('Sign in')+`<div class="pad center" style="padding-top:30px"><div class="ring" style="margin:0 auto 16px;width:48px;height:48px"></div><h2 style="margin:0 0 4px">Sign in to My One NZ</h2><p class="muted small">Mock login — training only</p><div class="card" style="text-align:left;margin-top:18px"><label class="muted small">Mobile number</label><input class="field" id="loginNum" placeholder="021 000 0000" value="${S.customer.msisdn}"><button class="btn btn-green" style="margin-top:16px" data-act="loginGo">Continue</button></div></div>`;
 }
+function savedCardsView(){
+  const cards=S.savedCardsScreen||[];
+  let body;
+  if(!cards.length){
+    body=`<div class="savedcards-page"><div class="savedcards-empty">
+      <div class="savedcards-illus" aria-hidden="true"></div>
+      <p class="savedcards-copy">You have no credit/debit cards saved to use. To add one, click the 'Add a new card' button below.</p>
+      <button class="btn savedcards-add" data-act="addNewCard">Add a new card</button>
+    </div></div>`;
+  } else {
+    body=`<div class="savedcards-page">
+      <p class="savedcards-intro">Save your credit card details, so you don't have to enter them every time you pay your bill or Top Up. You can store up to a maximum of 10 cards.</p>
+      <div class="savedcards-title">Saved Cards</div>
+      ${cards.map((c,i)=>`<div class="savedcards-list-card"><div class="savedcards-brandrow"><span class="savedcards-visa">VISA</span><span>${esc((c.name||'SEAN').toUpperCase())}</span></div><div class="savedcards-number">**** **** **** ${esc(c.last4||'0708')}</div><div class="savedcards-exp">Expires ${esc(c.month||'06')}/${esc(String(c.year||'2028').slice(-2))}</div></div>`).join('')}
+      <button class="btn savedcards-add" data-act="addNewCard">Add a new card</button>
+    </div>`;
+  }
+  if(S.cardEntry.security){ body += `<div class="security-overlay"><div class="security-panel"><p>For your security, you may be redirected to your bank to validate your card details.</p><button class="btn security-confirm" data-act="confirmCardSecurity">Confirm</button><button class="btn security-cancel" data-act="cancelCardSecurity">Cancel</button></div></div>`; }
+  return body;
+}
+function addCardView(){
+  const c=S.cardEntry;
+  const months=Array.from({length:12},(_,i)=>String(i+1).padStart(2,'0'));
+  const years=Array.from({length:12},(_,i)=>String(2026+i));
+  return `<div class="cardentry-page"><div class="merchant-name">One New Zealand Group Ltd</div><div class="worldline-form">
+    <div class="pay-steps"><div>Shopping<br>cart</div><div>Payment<br>details</div><div>Payment<br>complete</div><div class="pay-step-line"><span></span><span></span></div></div>
+    <label class="wl-label">Card number*</label><input class="wl-input" id="cardNumber" inputmode="numeric" maxlength="19" value="${escAttr(c.number)}">
+    <label class="wl-label">Cardholder's name*</label><input class="wl-input" id="cardName" value="${escAttr(c.name)}">
+    <div class="wl-row"><div><label class="wl-label">Expiry month*</label><select class="wl-select" id="cardMonth">${months.map(x=>`<option ${x===c.month?'selected':''}>${x}</option>`).join('')}</select></div><div><label class="wl-label">Expiry year*</label><select class="wl-select" id="cardYear">${years.map(x=>`<option ${x===c.year?'selected':''}>${x}</option>`).join('')}</select></div></div>
+    <label class="wl-label">Card verification<br>code*</label><div class="wl-cvv"><input class="wl-input" id="cardCvv" inputmode="numeric" maxlength="4" value="${escAttr(c.cvv)}"><span class="wl-help">?</span></div>
+    <div class="wl-total"><b>Total charge</b><span>NZD 0.00</span></div>
+    <button class="btn wl-pay" data-act="paySecurely">🔒 <span>Pay Securely</span></button>
+    <span class="wl-cancel" data-act="cancelAddCard">Cancel</span>
+    <div class="worldline-footer"><div>Payment processed by</div><div class="worldline-word">WORLDLINE ◖</div><div class="worldline-links">About Worldline&nbsp; | &nbsp;Security&nbsp; | &nbsp;Legal info</div></div>
+  </div></div>`;
+}
+
 function placeholderView(){return `<div class="result"><div class="tick" style="background:#eef1f3;color:#7b828a">${I.doc}</div><h2>Out of scope (v1)</h2><p class="muted">This screen isn't part of the prepay sandbox yet. It's here so navigation never dead-ends.</p><button class="btn btn-ghost" style="max-width:200px;margin:10px auto 0" data-nav="home">Back to home</button></div>`;}
 function errorView(){return `<div class="result"><div class="tick no">${I.cross}</div><h2>Something went wrong</h2><p class="muted">We couldn't complete that. Please check your connection and try again.</p><button class="btn btn-green" style="max-width:200px;margin:14px auto 0" data-act="retry">Retry</button></div>`;}
 function resultView(ok,title,msg,homeNav){return `<div class="result"><div class="tick ${ok?'ok':'no'}">${ok?I.check:I.cross}</div><h2>${title}</h2><p class="muted">${msg}</p><button class="btn btn-green" style="max-width:220px;margin:16px auto 0" data-nav="${homeNav||(ok?'home':'topup')}">${ok?'Done':'Try again'}</button></div>`;}
@@ -1531,10 +1690,15 @@ function applyProfile(k){
   Object.assign(S.flags,p.flags); navigate('home');
 }
 function setMode(m){
-  const fast=S.flags.fast; S=defaultState(); S.flags.fast=fast;
-  if(m==='new'){ S.newacct.on=true; S.route='auth'; S.view='screen'; S.hist=[]; }
-  else { S.route='home'; S.view='screen'; S.hist=[]; }
-  $('#modeExisting').classList.toggle('on',m==='existing');
+  const fast=S.flags.fast; S=defaultState(); S.flags.fast=fast; S.mode=m;
+  if(m==='paygo'){
+    S.customer={name:'Pay & Go',msisdn:'021 027 63868',balance:3.50,expiry:'30 Apr 27',plan:{type:'paygo',label:'Pay & Go',rates:{mb:'50c',min:'49c',txt:'20c'}}};
+    S.refreshed='09:47';
+  } else if(m==='new'){ S.newacct.on=true; S.route='auth'; S.view='screen'; S.hist=[]; }
+  else { S.mode='prepay'; }
+  if(m!=='new'){ S.route='home'; S.view='screen'; S.hist=[]; }
+  $('#modeExisting').classList.toggle('on',m==='paygo');
+  $('#modePrepay').classList.toggle('on',m==='prepay');
   $('#modeNew').classList.toggle('on',m==='new');
   render();
 }
@@ -1547,7 +1711,8 @@ document.addEventListener('click',e=>{
     navigate(r); return; }
   const act=e.target.closest('[data-act]');
   if(act){ const a=act.dataset.act;
-    if(a==='completeTopup') doCompleteTopup();
+    if(a==='cycleUsage'){ navigate('active'); }
+    else if(a==='completeTopup') doCompleteTopup();
     else if(a==='addonLearn'){ const x=ADDONS.find(v=>v.id===act.dataset.id); if(x) modal(x.t,x.d+' Price: $'+Number(x.price).toFixed(Number(x.price)%1?2:0)+' '+x.per+'.','Close',null); }
     else if(a==='addonMenu') openSheet([{l:'View details',fn:()=>{ const x=ADDONS.find(v=>v.id===act.dataset.id); if(x) modal(x.t,x.d,'Close',null); }},{l:'Buy Add-On',fn:()=>doBuyAddon(act.dataset.id)}]);
     else if(a==='buyAddon') doBuyAddon(act.dataset.id);
@@ -1567,13 +1732,21 @@ document.addEventListener('click',e=>{
     else if(a==='carPrev'){ S.wallet.offer=Math.max(0,S.wallet.offer-1); render(); }
     else if(a==='carNext'){ S.wallet.offer=Math.min(EARN.length-1,S.wallet.offer+1); render(); }
     else if(a==='usageTab'){ S.usage.tab=act.dataset.t; render(); }
-    else if(a==='setupAuto') toast('Auto Top Up setup would capture a card + threshold (out of scope).');
+    else if(a==='setupAuto') navigate('autoRenew');
+    else if(a==='setupAutoTopup') toast('Auto Top Up setup would capture a card + threshold (out of scope).');
+    else if(a==='startAutoRenewSetup') toast('Auto Renew payment-method setup would continue from here.');
     else if(a==='stepUp'){ S.pay.step+=1; render(); }
     else if(a==='stepDown'){ S.pay.step=Math.max(1,S.pay.step-1); render(); }
     else if(a==='confirmAnother'){ if(!validNum(S.pay.anotherNum)){ toast('Enter a valid One NZ Prepay mobile number.'); return; } processing('topupanother',()=>flash('topupanother',resultView(true,'Top up sent',`$${S.pay.step} top up requested for ${S.pay.anotherNum}.`,'payments'))); }
     else if(a==='confirmAcct'){ const amt=Number(S.pay.acctAmt); if(!/^\d{9}$/.test(String(S.pay.acctNum).replace(/\D/g,''))){ toast('Enter the 9-digit billing account number.'); return; } if(!(amt>0)){ toast('Enter a payment amount greater than $0.'); return; } processing('payanother',()=>flash('payanother',resultView(true,'Payment submitted',`Payment of ${money(amt)} to account ${S.pay.acctNum} submitted.`,'payments'))); }
     else if(a==='exploreOffer') toast('Offer details / in-store redemption (out of scope).');
     else if(a==='browse') toast('Opens the online store / store finder (out of scope).');
+    else if(a==='addNewCard'){ S.cardEntry={number:'',name:'',month:'09',year:'2026',cvv:'',security:false}; navigate('addcard'); }
+    else if(a==='paySecurely'){ const c=S.cardEntry; const digits=c.number.replace(/\D/g,''); if(digits.length<12){toast('Enter a valid card number.');return;} if(!c.name.trim()){toast('Enter the cardholder name.');return;} if(c.cvv.replace(/\D/g,'').length<3){toast('Enter the card verification code.');return;} const last4=digits.slice(-4); S.savedCardsScreen=[{name:c.name,brand:'VISA',last4,month:c.month,year:c.year}]; c.security=true; S.route='_cards'; S.view='screen'; render(); }
+    else if(a==='confirmCardSecurity'){ S.cardEntry.security=false; render(); toast('Card saved.'); }
+    else if(a==='cancelCardSecurity'){ S.savedCardsScreen=[]; S.cardEntry.security=false; navigate('addcard'); }
+    else if(a==='cancelAddCard'){ navigate('_cards'); }
+    else if(a==='removeSavedCard'){ S.savedCardsScreen.splice(+act.dataset.i,1); render(); toast('Saved card removed.'); }
     else if(a==='editField') toast('Inline edit form (out of scope for the sandbox).');
     else if(a==='loginGo'){ navigate('home'); toast('Signed in (mock)'); }
     else if(a==='closeHelp') closeHelp();
@@ -1627,7 +1800,16 @@ document.addEventListener('input',e=>{
   if(e.target.id==='rgFn') S.newacct.fn=e.target.value;
   if(e.target.id==='rgLn') S.newacct.ln=e.target.value;
   if(e.target.id==='rgDob') S.newacct.dob=e.target.value;
+  if(e.target.id==='cardNumber'){ const d=e.target.value.replace(/\D/g,'').slice(0,16); S.cardEntry.number=d.replace(/(.{4})/g,'$1 ').trim(); e.target.value=S.cardEntry.number; }
+  if(e.target.id==='cardName') S.cardEntry.name=e.target.value;
+  if(e.target.id==='cardCvv'){ S.cardEntry.cvv=e.target.value.replace(/\D/g,'').slice(0,4); e.target.value=S.cardEntry.cvv; }
 });
+
+document.addEventListener('change',e=>{
+  if(e.target.id==='cardMonth') S.cardEntry.month=e.target.value;
+  if(e.target.id==='cardYear') S.cardEntry.year=e.target.value;
+});
+
 document.addEventListener('keydown',e=>{ if(e.target.id==='chatInput' && e.key==='Enter'){ e.preventDefault(); sendChat(); return; } if(e.key==='Escape'){ const m=$('#modal'); const ds=$('#dealSheet'); const sh=$('#sheet'); if(m) closeModal(); else if(ds) closeDealSheet(); else if(sh) sh.remove(); else if(document.body.classList.contains('panel-open')&&window.matchMedia('(max-width:980px)').matches){document.body.classList.remove('panel-open');$('#panelToggle').classList.remove('on');} } });
 document.addEventListener('click',e=>{ if(e.target.id==='refreshBtn'||e.target.closest('#refreshBtn')){ const r=$('#refreshBtn'); if(r)r.innerHTML='<div class="spinner" style="width:14px;height:14px;border-width:2px"></div>'; setTimeout(()=>{S.refreshed=nowHM();render();},600); } },true);
 
@@ -1646,8 +1828,9 @@ function quickSheet(){
 $('#panelToggle').onclick=()=>{ document.body.classList.toggle('panel-open'); const open=document.body.classList.contains('panel-open'); $('#panelToggle').classList.toggle('on',open); $('#panelToggle').setAttribute('aria-expanded',String(open)); };
 $('#scrim').onclick=()=>{ document.body.classList.remove('panel-open'); $('#panelToggle').classList.remove('on'); $('#panelToggle').setAttribute('aria-expanded','false'); };
 $('#balSet').onclick=()=>{ const v=parseFloat($('#balInput').value); if(!isNaN(v)&&v>=0){S.customer.balance=v;render();} };
-$('#resetBtn').onclick=()=>{ const m=S.newacct.on?'new':'existing'; const fast=S.flags.fast; S=defaultState(); S.flags.fast=fast; if(m==='new'){S.newacct.on=true;S.route='auth';} else {S.route='home';} S.hist=[]; render(); };
-$('#modeExisting').onclick=()=>setMode('existing');
+$('#resetBtn').onclick=()=>{ const m=S.mode||'prepay'; const fast=S.flags.fast; setMode(m); S.flags.fast=fast; syncTools(); render(); };
+$('#modeExisting').onclick=()=>setMode('paygo');
+$('#modePrepay').onclick=()=>setMode('prepay');
 $('#modeNew').onclick=()=>setMode('new');
 
 buildTools();
